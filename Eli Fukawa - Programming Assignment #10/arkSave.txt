@@ -1,0 +1,25 @@
+20
+13
+3
+10
+Hard
+Dog 13 male
+Dog 13 female
+Cat 13 male
+Cat 13 female
+Goldfish 13 male
+Goldfish 13 female
+Shark 13 male
+Shark 13 female
+Eagle 13 male
+Eagle 13 female
+Parakeet 13 male
+Parakeet 13 female
+Goldfish 7 male
+Shark 7 male
+Eagle 4 female
+Parakeet 4 female
+Dog 1 male
+Cat 1 female
+Goldfish 1 male
+Shark 1 male
